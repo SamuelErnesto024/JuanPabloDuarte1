@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia | Desafío Duarte</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body class="animate__animated animate__fadeIn">
+
+    <nav class="navbar">
+        <div class="logo">DUARTE<span>1813</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="biografia.html">Biografía</a></li>
+            <li><a href="trivia.html" class="active">Trivia Interactiva</a></li>
+        </ul>
+    </nav>
+
+    <main class="container quiz-screen">
+        <div class="quiz-container animate__animated animate__backInUp" id="quiz-box">
+            <h2>Desafío de Historia</h2>
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+            
+            <div id="question-area">
+                <p id="question-text">Preparando preguntas...</p>
+                <div id="options-container" class="options-grid">
+                    </div>
+            </div>
+
+            <div id="result-area" class="hide">
+                <h3 id="result-title"></h3>
+                <p id="result-score"></p>
+                <button onclick="location.reload()" class="btn btn-primary">Reiniciar Desafío</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
